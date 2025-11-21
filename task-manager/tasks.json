@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "チラシ入稿",
+    "assignee": "笈木",
+    "due_date": "2025-12-01",
+    "status": "done"
+  },
+  {
+    "id": 2,
+    "title": "小道具買い出し",
+    "assignee": "伊奈",
+    "due_date": "2026-01-15",
+    "status": "todo"
+  },
+  {
+    "id": 3,
+    "title": "稽古スケジュール確定",
+    "assignee": "滝本",
+    "due_date": "2025-11-25",
+    "status": "todo"
+  }
+]
